@@ -1,4 +1,5 @@
 package com.klef.soa.docker.dto;
+import java.util.*;
 
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
